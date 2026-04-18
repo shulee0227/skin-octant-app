@@ -1,0 +1,12 @@
+{
+  "name": "skin-octant-app",
+  "private": true,
+  "description": "肌質3次元評価ツール（8象限判定）— ローカル静的サーバー",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shulee0227/skin-octant-app.git"
+  },
+  "scripts": {
+    "start": "python3 -m http.server 5173 --bind 127.0.0.1"
+  }
+}
